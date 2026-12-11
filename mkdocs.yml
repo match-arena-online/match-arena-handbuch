@@ -1,0 +1,85 @@
+site_name: Match Arena Handbuch
+site_url: https://match-arena.readthedocs.io/
+site_description: Das deutschsprachige Match Arena Handbuch – Regeln, Steuerung, Strategie und Technik des Match-3-Duells. Match Arena kostenlos im Browser spielen.
+site_author: Match Arena Handbuch
+copyright: Match Arena Handbuch – unabhängiges Fanprojekt. „Match Arena“ ist ein Spiel von PecPoc Games.
+repo_url: https://github.com/match-arena-online/match-arena-handbuch
+repo_name: match-arena-handbuch
+edit_uri: ""
+
+theme:
+  name: material
+  language: de
+  custom_dir: overrides
+  favicon: assets/bilder/favicon.png
+  logo: assets/bilder/favicon.png
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.tooltips
+
+nav:
+  - Start: index.md
+  - Jetzt spielen: spielen.md
+  - Anleitung:
+      - Spielregeln: regeln.md
+      - Steuerung: steuerung.md
+      - Strategie: strategie.md
+  - Technik:
+      - So funktioniert das Spiel: technik.md
+      - Glossar: glossar.md
+  - Wissen:
+      - Wo spielen? 1001, 123, Poki: portale.md
+      - Häufige Fragen: faq.md
+  - Impressum: impressum.md
+
+extra_css:
+  - assets/css/handbuch.css
+extra_javascript:
+  - assets/js/bonbon-duell.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Link zu diesem Abschnitt
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang: de
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/solid/candy-cane
+      link: https://match-arena-online.github.io/
+      name: Bonbon-Duell
